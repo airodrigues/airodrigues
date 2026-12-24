@@ -1,8 +1,23 @@
-![Alexandre Iglesias Rodrigues — Android e web](./capa.svg)
+![Alexandre Iglesias Rodrigues — Sistemas web, APIs e aplicativos](./capa.svg)
 
-Oi, sou o Alexandre! Aqui reúno meus estudos de desenvolvimento Android em Java. Gosto de explorar o caminho dos dados dentro de um app, desde uma anotação salva no celular até uma mensagem que aparece na tela de outra pessoa.
+Oi, sou o Alexandre! Desenvolvo sistemas de gestão, sites e aplicativos. Hoje trabalho principalmente com **TypeScript**, tanto nas interfaces quanto nas APIs que conectam os sistemas.
 
-## Projetos em destaque
+## No que trabalho hoje
+
+- **Gestão financeira e operacional** — Crio painéis para acompanhar despesas e pagamentos, importar planilhas e visualizar os dados em gráficos.
+- **Sites e portais** — Desenvolvo sites institucionais, formulários e áreas administrativas para gerenciar cadastros e documentos.
+- **Integrações e aplicativos** — Trabalho com sincronização de dados entre sistemas e desenvolvo ferramentas para Android e desktop.
+
+| Área | Tecnologias que uso |
+| --- | --- |
+| Interfaces web | React, Next.js, SvelteKit, Astro e Tailwind CSS |
+| APIs e validação de dados | TypeScript, Hono, Zod e Cloudflare Workers |
+| Bancos de dados e acesso a dados | Cloudflare D1, Supabase e Drizzle ORM |
+| Aplicativos e ferramentas | Kotlin, Rust, Python e Capacitor |
+
+## Projetos públicos em destaque
+
+Estes estudos em Java para Android mostram como implementei conversas em tempo real, um fluxo de compra e um feed de fotos.
 
 ### [WhatsApp Clone](https://github.com/airodrigues/WhatsAppClone) · Android e Firebase
 
@@ -16,7 +31,7 @@ O projeto está dividido em duas partes. No [app Android](https://github.com/air
 
 Um estudo inspirado no Instagram. O código mostra como publicar uma imagem, atualizar o feed e consultar as fotos de outros usuários.
 
-## Outros projetos por tema
+## Outros estudos públicos por tema
 
 | Tema | O que explorar |
 | --- | --- |
