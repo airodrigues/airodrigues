@@ -4,6 +4,8 @@
 
 Desenvolvo aplicações web, ferramentas para desktop e apps Android. Trabalho principalmente com **TypeScript** e uso **Rust** e **Kotlin** em projetos que conectam dispositivos.
 
+Sou desenvolvedor por diversão e **vibecoder por falta de horas no dia**. 😄 Sei programar. O que ainda não consegui foi fazer a semana ter oito dias. Com a IA, consigo tirar do papel projetos que, sozinho, ficariam na lista do “quando eu tiver tempo”.
+
 ## Projetos em destaque
 
 ### [Indagatrix](https://github.com/airodrigues/indagatrix) · Consulta fiscal
@@ -67,3 +69,15 @@ Um estudo inspirado no Instagram. O código mostra como publicar uma imagem, atu
 </details>
 
 [Ver todos os repositórios →](https://github.com/airodrigues?tab=repositories)
+
+## E pra pagar as contas? 💼
+
+O Rachaí divide a conta, o Zerup calcula quem deve pra quem e **o SAP paga os boletos**. 😄
+
+Sou **consultor SAP SD sênior** com mais de 25 anos de experiência no ecossistema SAP e certificação **SAP S/4HANA Sales 2404**. Desenho processos de ponta a ponta, do pedido de venda à entrega e à emissão do documento fiscal, integrando vendas **(SD)**, transporte, estoque e armazenagem **(TM, IM, WM e EWM)**.
+
+- **Fiscal** — Trabalho com a Localização Brasil para mercadorias e serviços, com SAP DRC, Avalara e ONESOURCE DF-e da Thomson Reuters. Também tenho experiência técnica e funcional com eDoc na Colômbia e no México.
+- **Projetos internacionais** — Participei de rollouts globais com atuação na Suíça, Alemanha, Canadá e México.
+- **ABAP** — Uso depuração e análise técnica para investigar falhas e escrever especificações mais precisas.
+
+Atualmente curso a **pós-graduação em Supply Chain Management na FGV**. Sim, achei mais uma coisa pra fazer nas mesmas 24 horas. 😅
