@@ -1,4 +1,4 @@
-![Alexandre Iglesias Rodrigues — Sistemas web, APIs e aplicativos](./capa.svg)
+![Observatório ao entardecer em pixel art](./capas/C1.jpg)
 
 Oi, sou o Alexandre! Desenvolvo sistemas de gestão, sites e aplicativos. Hoje trabalho principalmente com **TypeScript**, tanto nas interfaces quanto nas APIs que conectam os sistemas.
 
