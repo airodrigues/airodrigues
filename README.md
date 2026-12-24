@@ -1,23 +1,46 @@
 ![Observatório ao entardecer em pixel art](./capas/C1.jpg)
 
-Oi, sou o Alexandre! Desenvolvo sistemas de gestão, sites e aplicativos. Hoje trabalho principalmente com **TypeScript**, tanto nas interfaces quanto nas APIs que conectam os sistemas.
+# Alexandre Iglesias Rodrigues
 
-## No que trabalho hoje
+Desenvolvo aplicações web, ferramentas para desktop e apps Android. Trabalho principalmente com **TypeScript** e uso **Rust** e **Kotlin** em projetos que conectam dispositivos.
 
-- **Gestão financeira e operacional** — Crio painéis para acompanhar despesas e pagamentos, importar planilhas e visualizar os dados em gráficos.
-- **Sites e portais** — Desenvolvo sites institucionais, formulários e áreas administrativas para gerenciar cadastros e documentos.
-- **Integrações e aplicativos** — Trabalho com sincronização de dados entre sistemas e desenvolvo ferramentas para Android e desktop.
+## Projetos em destaque
 
-| Área | Tecnologias que uso |
+### [Indagatrix](https://github.com/airodrigues/indagatrix) · Consulta fiscal
+
+Criei uma interface de pesquisa para consultar classificações e códigos fiscais, como NCM, CEST e CFOP. Dá para navegar pela NCM por capítulo ou ir direto à ficha de um código. O projeto reúne os importadores de dados, o histórico de atualizações e o portal em Astro.
+
+### [Atlas Anatomia 3D](https://github.com/airodrigues/atlas-anatomia-3d) · Visualização interativa
+
+Um atlas do corpo humano em português. O painel de camadas permite explorar como músculos, vasos e outras estruturas se relacionam no espaço. Desenvolvi a interface em Svelte e a visualização 3D com Three.js e WebGPU.
+
+### [RemDesk](https://github.com/airodrigues/RemDesk) · Acesso remoto
+
+Como ligar e usar um computador à distância? Um celular Android envia o sinal de Wake-on-LAN. Depois, o navegador exibe a tela do computador e permite controlar mouse e teclado. O projeto combina Rust, Kotlin e uma rede privada via Tailscale.
+
+### [Zerup](https://github.com/airodrigues/Zerup) · Despesas compartilhadas
+
+Um app instalável para dividir a conta enquanto o grupo faz os pedidos. Cada pessoa acompanha sua parte e registra os acertos feitos fora do app. A interface usa React e a API usa Hono e Drizzle ORM.
+
+### [Danfy](https://github.com/airodrigues/danfy) · Documentos fiscais
+
+Transforma o XML de uma nota fiscal de serviço nacional em um DANFSe em PDF. Separei a leitura e a validação do XML da aplicação em Next.js para que a interface e a API usem o mesmo gerador.
+
+## Mais projetos
+
+| Área | Projeto |
 | --- | --- |
-| Interfaces web | React, Next.js, SvelteKit, Astro e Tailwind CSS |
-| APIs e validação de dados | TypeScript, Hono, Zod e Cloudflare Workers |
-| Bancos de dados e acesso a dados | Cloudflare D1, Supabase e Drizzle ORM |
-| Aplicativos e ferramentas | Kotlin, Rust, Python e Capacitor |
+| Música | [DiscLens](https://github.com/airodrigues/DiscLens) usa o Discogs para conferir, ainda na loja, se um disco já está na coleção ou na lista de desejos. |
+| Jogos | [Capivara Blocos](https://github.com/airodrigues/capivara-blocos) é um quebra-cabeça de encaixe em que cada casa do tabuleiro 8×8 é uma capivara no banho termal. |
+| Ferramentas web | [Toolcraft](https://github.com/airodrigues/toolcraftweb) reúne conversores de imagens, CSV e JSON, além de ferramentas de CSS. |
+| Calculadoras | [Mão na Roda](https://github.com/airodrigues/maonaroda) explica os cálculos de salário líquido, férias, 13º e rescisão. |
+| Esporte | [Ritmo](https://github.com/airodrigues/ritmo-dashboard-pessoal) combina atividades do Garmin Connect e previsão do tempo para planejar treinos. |
+| Painéis pessoais | [Sports Dashboard](https://github.com/airodrigues/sports-dashboard) reúne treinos, composição corporal, provas e finanças em um painel com componentes reutilizáveis. |
+| Finanças | [Rachaí](https://github.com/airodrigues/Rachai) organiza despesas por grupo e acompanha os saldos entre amigos. |
+| Design | [PlumaByte](https://github.com/airodrigues/PlumaByte) reúne o site, o sistema de design e os estudos de identidade visual da marca. |
 
-## Projetos públicos em destaque
-
-Estes estudos em Java para Android mostram como implementei conversas em tempo real, um fluxo de compra e um feed de fotos.
+<details>
+<summary><strong>Estudos de Android em Java</strong></summary>
 
 ### [WhatsApp Clone](https://github.com/airodrigues/WhatsAppClone) · Android e Firebase
 
@@ -31,7 +54,7 @@ O projeto está dividido em duas partes. No [app Android](https://github.com/air
 
 Um estudo inspirado no Instagram. O código mostra como publicar uma imagem, atualizar o feed e consultar as fotos de outros usuários.
 
-## Outros estudos públicos por tema
+### Outros estudos por tema
 
 | Tema | O que explorar |
 | --- | --- |
@@ -40,5 +63,7 @@ Um estudo inspirado no Instagram. O código mostra como publicar uma imagem, atu
 | Interface | [Abas deslizantes](https://github.com/airodrigues/sliding-tabs) e [navegação entre telas de uma consultoria](https://github.com/airodrigues/AtmEmpresaConsultoria). |
 | Jogos e áudio | [Flappy Bird com libGDX](https://github.com/airodrigues/FlappyBird), [Cara ou Coroa](https://github.com/airodrigues/CaraOuCoroa), [Adivinha](https://github.com/airodrigues/Adivinha) e [Sons dos Bichos](https://github.com/airodrigues/SomBichosAula). |
 | Cálculos simples | [Gasolina ou Álcool](https://github.com/airodrigues/GasolinaouAlcool) compara preços de combustível. [Idade de Cachorro](https://github.com/airodrigues/IdadedeCachorro) exercita a entrada de números. |
+
+</details>
 
 [Ver todos os repositórios →](https://github.com/airodrigues?tab=repositories)
