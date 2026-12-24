@@ -20,7 +20,7 @@ Criei uma interface de pesquisa para consultar classificações e códigos fisca
     <td width="50%" valign="top"><a href="https://github.com/airodrigues/RemDesk"><img src="./miniaturas/RemDesk.jpg" width="100%" alt="RemDesk"></a><br>Ligue o PC pelo Android e controle a sessão pelo navegador com Rust, Kotlin e Tailscale.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/airodrigues/Zerup"><img src="./miniaturas/Zerup.jpg" width="100%" alt="Zerup"></a><br>Divida a comanda ao vivo e acompanhe os acertos entre amigos. Feito com React, Hono e Drizzle ORM.</td>
+    <td width="50%" valign="top"><a href="https://github.com/airodrigues/Zerup"><img src="./miniaturas/Zerup.jpg" width="100%" alt="Zerup"></a><br>Divida a comanda ao vivo e acompanhe os acertos entre amigos. Feito com React, Hono e Drizzle ORM.<br><br><a href="https://zerup.plumabyte.app/"><img src="./botoes/Zerup.svg" alt="Abrir Zerup" width="168"></a></td>
     <td width="50%" valign="top"><a href="https://github.com/airodrigues/danfy"><img src="./miniaturas/danfy.jpg" width="100%" alt="Danfy"></a><br>Converta o XML da NFS-e Nacional em PDF. A interface em Next.js e a API usam o mesmo gerador.<br><br><a href="https://danfy.vercel.app/pt"><img src="./botoes/danfy.svg" alt="Testar Danfy" width="168"></a><br><sub>Ambiente de testes. Use dados fictícios.</sub></td>
   </tr>
 </table>
