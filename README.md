@@ -72,6 +72,8 @@ Um estudo inspirado no Instagram. O código mostra como publicar uma imagem, atu
 
 ## O que acontece enquanto eu deveria estar dormindo 🌙
 
+![Capivara de fones às 02h17, café Java e um caminhão SAP no notebook](./madrugada.svg)
+
 <p align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=airodrigues&amp;theme=tokyonight" alt="Estatísticas de atividade no GitHub">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=airodrigues&amp;theme=tokyonight" alt="Linguagens mais usadas por número de repositórios">

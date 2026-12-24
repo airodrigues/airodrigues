@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="title desc">
+<title id="title">Só mais um commit…</title>
+<desc id="desc">De madrugada, uma capivara de fones acompanha o código no notebook. O caminhão SAP faz uma entrega enquanto sai vapor da caneca de Java.</desc>
+<style>
+text{font-family:Consolas,"Liberation Mono",monospace}
+@media (prefers-reduced-motion:no-preference){
+  .steam{animation:steam 3s ease-out infinite}
+  .later{animation-delay:-1.5s}
+  .blink{animation:blink 4.2s infinite;transform-origin:0 0}
+  .nod{animation:nod 2.4s ease-in-out infinite;transform-origin:761px 205px}
+  .meteor{animation:shoot 12s infinite}
+  .stars{animation:stars 3s ease-in-out infinite alternate}
+  .truck{animation:drive 10s linear infinite}
+  .type{animation:typing 10s steps(22) infinite}
+  .ok{animation:done 10s infinite}
+  .cursor{animation:cursor 1s steps(1) infinite}
+  .eq{animation:beat .8s ease-in-out infinite alternate;transform-origin:0 0}
+  .mid{animation-delay:-.5s}
+  .low{animation-delay:-.9s}
+}
+@keyframes drive{0%,32%{transform:translateX(-72px)}67%,88%{transform:translateX(146px)}100%{transform:translateX(310px)}}
+@keyframes done{0%,66%,94%,100%{opacity:0}69%,90%{opacity:1}}
+@keyframes typing{0%,5%{transform:translateX(-217px)}35%,97%{transform:translateX(0)}100%{transform:translateX(-217px)}}
+@keyframes steam{0%{opacity:0;transform:translateY(8px)}35%{opacity:.75}100%{opacity:0;transform:translateY(-22px)}}
+@keyframes blink{0%,45%,49%,100%{transform:scaleY(1)}47%{transform:scaleY(.08)}}
+@keyframes nod{50%{transform:rotate(-3deg) translateY(3px)}}
+@keyframes shoot{0%,66%{opacity:0;transform:translate(80px,-28px)}67%{opacity:1}74%,100%{opacity:0;transform:translate(-145px,65px)}}
+@keyframes stars{from{opacity:.3}to{opacity:1}}
+@keyframes cursor{50%{opacity:0}}
+@keyframes beat{to{transform:scaleY(.25)}}
+</style>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#101632"/><stop offset=".56" stop-color="#413879"/><stop offset="1" stop-color="#e08099"/></linearGradient>
+ <linearGradient id="desk" x2="0" y2="1"><stop stop-color="#413058"/><stop offset="1" stop-color="#16152d"/></linearGradient>
+ <linearGradient id="rim"><stop stop-color="#68e1e3"/><stop offset=".47" stop-color="#8984fa"/><stop offset="1" stop-color="#ff9fb5"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#80bafa" stop-opacity=".45"/><stop offset="1" stop-color="#658aff" stop-opacity="0"/></radialGradient>
+ <pattern id="win" width="26" height="24" patternUnits="userSpaceOnUse"><path fill="#8065bc" d="M2 2h5v8H2zM14 15h5v6h-5z"/><path fill="#ffc38d" d="M14 2h5v6h-5z"/></pattern>
+ <pattern id="keys" width="17" height="8" patternUnits="userSpaceOnUse"><rect width="15" height="6" fill="#191a35" rx="1"/></pattern>
+ <path id="star" d="M0-5 1-1 5 0 1 1 0 5-1 1-5 0-1-1Z" fill="#ffefcc"/>
+ <clipPath id="frame"><rect width="960" height="300" rx="17"/></clipPath>
+ <clipPath id="road"><rect x="317" y="167" width="288" height="39"/></clipPath>
+ <clipPath id="line"><rect class="type" x="341" y="133" width="218" height="22"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<path fill="url(#sky)" d="M0 0H960V300H0z"/>
+<circle cx="111" cy="70" r="112" fill="url(#aura)"/>
+<path d="M120 31a36 36 0 1 0 24 57 34 34 0 0 1-24-57" fill="#fff0bf"/>
+<g class="stars"><use href="#star" x="40" y="48"/><use href="#star" x="184" y="75"/><use href="#star" x="258" y="29"/><use href="#star" x="887" y="95"/><use href="#star" x="648" y="49"/><use href="#star" x="920" y="33"/></g>
+<path d="M22 92h2m46-76h2m95 16h2m33 74h2m18-62h2m126-18h2m194-7h2m173 9h2m80-11h2m76 40h2m-222 33h2M281 88h2" stroke="#b9d4ff" stroke-width="2"/>
+<path class="meteor" d="M208 53l68-29" stroke="url(#rim)" stroke-width="2" stroke-linecap="round"/>
+<path fill="#373468" d="M0 112h41v31h38v-20h20v-9h17v45h51v-51h30v44h62v-42h36v29h420v-21h65v18h78v-31h17V88h8v17h14v56h25v-46h38v114H0z"/>
+<path id="buildings" fill="#191e40" d="M0 143h58v34h49v-30h36v29h69v-44h22V93h4v39h19v32h38v55h347v-42h42v-34h33v38h104v-48h53v35h32v-24h54v95H0z"/>
+<use href="#buildings" style="fill:url(#win)" opacity=".22"/>
+<path fill="url(#win)" opacity=".6" d="M0 151h50v69H0zM217 139h35v63h-35zM910 152h50v75h-50zM828 141h41v72h-41z"/>
+<path fill="url(#desk)" d="M0 226h960v74H0z"/>
+<path stroke="#e68fab" stroke-width="3" d="M0 226H960"/>
+<ellipse cx="470" cy="263" rx="380" ry="54" fill="url(#aura)"/>
+<!-- Relógio e café -->
+<rect x="30" y="193" width="89" height="45" rx="7" fill="#15152c" stroke="#776699" stroke-width="3"/>
+<text x="42" y="223" fill="#ff9a91" font-size="22" font-weight="bold">02<tspan class="cursor">:</tspan>17</text>
+<ellipse cx="182" cy="258" rx="71" ry="9" fill="#101029"/>
+<path d="M149 200Q106 189 124 224Q132 234 150 230" fill="none" stroke="#a3d9e2" stroke-width="11"/>
+<path d="M144 185H222L216 241Q215 257 183 257T149 241Z" fill="#b9e9ec"/>
+<ellipse cx="183" cy="185" rx="39" ry="9" fill="#edffff"/>
+<ellipse cx="183" cy="186" rx="34" ry="6" fill="#532e3d"/>
+<text x="183" y="230" text-anchor="middle" font-size="23" font-weight="bold" fill="#223558">Java</text>
+<g fill="none" stroke="#fff6db" stroke-width="4" stroke-linecap="round" opacity=".7"><path class="steam" d="M172 174q12-10 0-19t2-20"/><path class="steam later" d="M193 174q12-10 0-19t2-20"/></g>
+<!-- Notebook e terminal -->
+<ellipse cx="455" cy="270" rx="220" ry="12" fill="#15152e"/>
+<rect x="290" y="43" width="340" height="194" rx="14" fill="#171933" stroke="url(#rim)" stroke-width="4"/>
+<rect x="304" y="58" width="312" height="165" rx="6" fill="#0c1429"/>
+<path d="M305 86H615" stroke="#2f3b60"/>
+<circle cx="320" cy="72" r="4" fill="#ff898f"/><circle cx="334" cy="72" r="4" fill="#ffd18d"/><circle cx="348" cy="72" r="4" fill="#6ee6bc"/>
+<text x="472" y="77" font-size="14" text-anchor="middle" fill="#b0bded">airodrigues ~ terminal</text>
+<g font-size="17"><text x="318" y="118" fill="#65e5ca">❯ <tspan fill="#e1eaff">git commit -m</tspan></text>
+<text x="342" y="149" clip-path="url(#line)" fill="#ffcf92">"só mais um ajuste..."</text></g>
+<path d="M318 207H604" stroke="#435178" stroke-dasharray="9 6" stroke-width="2"/>
+<g clip-path="url(#road)"><g class="truck">
+<rect x="319" y="170" width="44" height="28" rx="3" fill="#6aaaff"/><path d="M365 180h11l9 11v7h-20Z" fill="#bda3fe"/><path d="M368 183h7l5 7h-12Z" fill="#243152"/>
+<text x="326" y="189" font-weight="bold" fill="#0b193c" font-size="16">SAP</text>
+<g stroke="#aac6f6" stroke-width="3" fill="#101932"><circle cx="332" cy="199" r="5"/><circle cx="375" cy="199" r="5"/></g></g></g>
+<g class="ok"><circle cx="572" cy="184" r="14" fill="#62e0bd"/><path d="M565 184l5 5 9-11" fill="none" stroke="#0a3442" stroke-width="4"/></g>
+<path d="M290 235h340l35 28H255Z" fill="#7b83bc"/>
+<path d="M302 239h315l18 14H284Z" fill="url(#keys)"/>
+<path d="M426 255h68l6 6h-80Z" fill="#464d82"/>
+<path d="M255 263h410q0 10-14 10H269q-14 0-14-10" fill="url(#rim)"/>
+<!-- Capivara de plantão -->
+<ellipse cx="769" cy="257" rx="105" ry="11" fill="#13142e"/>
+<g stroke="#3b2337" stroke-width="5" stroke-linejoin="round">
+<path d="M704 239Q699 180 769 173Q842 167 858 243Q820 262 704 239" fill="#bc6848"/>
+<g class="nod">
+<path d="M711 137Q697 69 756 76T822 143" stroke="#242540" stroke-width="15" fill="none"/>
+<circle cx="719" cy="112" r="18" fill="#aa5a3b"/>
+<path d="M709 149Q725 93 783 102Q836 103 834 166Q831 218 757 218L697 212Q660 209 671 176Q676 158 709 149Z" fill="#e7a264"/>
+<path d="M708 153q-31-2-39 23-10 36 29 36h26q22-53-16-59Z" fill="#ab5a42" stroke="none"/>
+<ellipse cx="680" cy="166" rx="12" ry="8" fill="#392438"/>
+<path d="M693 187q9 8 19 0" fill="none" stroke-linecap="round" stroke-width="3"/>
+<g transform="translate(751 149)"><ellipse class="blink" rx="6" ry="8" fill="#322039" stroke="none"/></g>
+<ellipse cx="750" cy="169" rx="12" ry="5" fill="#fa8970" stroke="none"/>
+<circle cx="796" cy="113" r="17" fill="#b96b48"/>
+<path d="M757 87q66-13 66 68" fill="none" stroke="#7f80ea" stroke-width="12"/>
+<rect x="790" y="132" width="48" height="59" rx="20" fill="#2a2c55"/>
+<g transform="translate(814 162)" stroke="#71e6ce" stroke-width="4" stroke-linecap="round"><path class="eq" d="M-8-6v12"/><path class="eq mid" d="M0-12v24"/><path class="eq low" d="M8-7V7"/></g>
+<circle cx="761" cy="82" r="22" fill="#ff9946"/><path d="M761 61q5-20 26-12-9 15-26 12" fill="#65cf96" stroke-width="3"/>
+</g>
+<path d="M722 222q-32-1-44 17-6 15 26 12l26-8m62-14q-31 1-39 17-2 14 28 10l28-10" fill="#dc8b58" stroke-linecap="round"/>
+</g>
+</g>
+</svg>
