@@ -8,38 +8,41 @@ Sou desenvolvedor por diversão e **vibecoder por falta de horas no dia**. 😄 
 
 ## Projetos em destaque
 
-### [Indagatrix](https://github.com/airodrigues/indagatrix) · Consulta fiscal
+<a href="https://github.com/airodrigues/indagatrix"><img src="./miniaturas/indagatrix.jpg" width="100%" alt="Indagatrix"></a>
 
 Criei uma interface de pesquisa para consultar classificações e códigos fiscais, como NCM, CEST e CFOP. Dá para navegar pela NCM por capítulo ou ir direto à ficha de um código. O projeto reúne os importadores de dados, o histórico de atualizações e o portal em Astro.
 
-### [Atlas Anatomia 3D](https://github.com/airodrigues/atlas-anatomia-3d) · Visualização interativa
-
-Um atlas do corpo humano em português. O painel de camadas permite explorar como músculos, vasos e outras estruturas se relacionam no espaço. Desenvolvi a interface em Svelte e a visualização 3D com Three.js e WebGPU.
-
-### [RemDesk](https://github.com/airodrigues/RemDesk) · Acesso remoto
-
-Como ligar e usar um computador à distância? Um celular Android envia o sinal de Wake-on-LAN. Depois, o navegador exibe a tela do computador e permite controlar mouse e teclado. O projeto combina Rust, Kotlin e uma rede privada via Tailscale.
-
-### [Zerup](https://github.com/airodrigues/Zerup) · Despesas compartilhadas
-
-Um app instalável para dividir a conta enquanto o grupo faz os pedidos. Cada pessoa acompanha sua parte e registra os acertos feitos fora do app. A interface usa React e a API usa Hono e Drizzle ORM.
-
-### [Danfy](https://github.com/airodrigues/danfy) · Documentos fiscais
-
-Transforma o XML de uma nota fiscal de serviço nacional em um DANFSe em PDF. Separei a leitura e a validação do XML da aplicação em Next.js para que a interface e a API usem o mesmo gerador.
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/airodrigues/atlas-anatomia-3d"><img src="./miniaturas/atlas-anatomia-3d.jpg" width="100%" alt="Atlas Anatomia 3D"></a><br>Explore o corpo humano por camadas em 3D com Svelte, Three.js e WebGPU.</td>
+    <td width="50%" valign="top"><a href="https://github.com/airodrigues/RemDesk"><img src="./miniaturas/RemDesk.jpg" width="100%" alt="RemDesk"></a><br>Ligue o PC pelo Android e controle a sessão pelo navegador com Rust, Kotlin e Tailscale.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/airodrigues/Zerup"><img src="./miniaturas/Zerup.jpg" width="100%" alt="Zerup"></a><br>Divida a comanda ao vivo e acompanhe os acertos entre amigos. Feito com React, Hono e Drizzle ORM.</td>
+    <td width="50%" valign="top"><a href="https://github.com/airodrigues/danfy"><img src="./miniaturas/danfy.jpg" width="100%" alt="Danfy"></a><br>Converta o XML da NFS-e Nacional em PDF. A interface em Next.js e a API usam o mesmo gerador.</td>
+  </tr>
+</table>
 
 ## Mais projetos
 
-| Área | Projeto |
-| --- | --- |
-| Música | [DiscLens](https://github.com/airodrigues/DiscLens) usa o Discogs para conferir, ainda na loja, se um disco já está na coleção ou na lista de desejos. |
-| Jogos | [Capivara Blocos](https://github.com/airodrigues/capivara-blocos) é um quebra-cabeça de encaixe em que cada casa do tabuleiro 8×8 é uma capivara no banho termal. |
-| Ferramentas web | [Toolcraft](https://github.com/airodrigues/toolcraftweb) reúne conversores de imagens, CSV e JSON, além de ferramentas de CSS. |
-| Calculadoras | [Mão na Roda](https://github.com/airodrigues/maonaroda) explica os cálculos de salário líquido, férias, 13º e rescisão. |
-| Esporte | [Ritmo](https://github.com/airodrigues/ritmo-dashboard-pessoal) combina atividades do Garmin Connect e previsão do tempo para planejar treinos. |
-| Painéis pessoais | [Sports Dashboard](https://github.com/airodrigues/sports-dashboard) reúne treinos, composição corporal, provas e finanças em um painel com componentes reutilizáveis. |
-| Finanças | [Rachaí](https://github.com/airodrigues/Rachai) organiza despesas por grupo e acompanha os saldos entre amigos. |
-| Design | [PlumaByte](https://github.com/airodrigues/PlumaByte) reúne o site, o sistema de design e os estudos de identidade visual da marca. |
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/airodrigues/DiscLens"><img src="./miniaturas/DiscLens.jpg" width="100%" alt="DiscLens"></a><br>Confira no Discogs se aquele vinil do sebo já está na sua coleção ou na lista de desejos.</td>
+    <td width="50%" valign="top"><a href="https://github.com/airodrigues/capivara-blocos"><img src="./miniaturas/capivara-blocos.jpg" width="100%" alt="Capivara Blocos"></a><br>Encaixe capivaras em um banho termal de 8×8 e complete fileiras para abrir espaço.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/airodrigues/toolcraftweb"><img src="./miniaturas/toolcraftweb.jpg" width="100%" alt="Toolcraft"></a><br>Converta imagens, CSV e JSON ou gere estilos CSS no navegador.</td>
+    <td width="50%" valign="top"><a href="https://github.com/airodrigues/maonaroda"><img src="./miniaturas/maonaroda.jpg" width="100%" alt="Mão na Roda"></a><br>Veja passo a passo como calcular salário líquido, férias, 13º e rescisão.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/airodrigues/ritmo-dashboard-pessoal"><img src="./miniaturas/ritmo-dashboard-pessoal.jpg" width="100%" alt="Ritmo"></a><br>Planeje treinos com o histórico do Garmin Connect e a previsão do tempo.</td>
+    <td width="50%" valign="top"><a href="https://github.com/airodrigues/sports-dashboard"><img src="./miniaturas/sports-dashboard.jpg" width="100%" alt="Sports Dashboard"></a><br>Acompanhe treinos, composição corporal, provas e finanças em um painel pessoal.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/airodrigues/Rachai"><img src="./miniaturas/Rachai.jpg" width="100%" alt="Rachaí"></a><br>Organize despesas por grupo e acompanhe os saldos entre amigos.</td>
+    <td width="50%" valign="top"><a href="https://github.com/airodrigues/PlumaByte"><img src="./miniaturas/PlumaByte.jpg" width="100%" alt="PlumaByte"></a><br>Conheça a pluma interativa, o sistema de design e os estudos de identidade visual da marca.</td>
+  </tr>
+</table>
 
 <details>
 <summary><strong>Estudos de Android em Java</strong></summary>
