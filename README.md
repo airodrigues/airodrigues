@@ -4,7 +4,7 @@
 
 Desenvolvo aplicações web, ferramentas para desktop e apps Android. Trabalho principalmente com **TypeScript** e uso **Rust** e **Kotlin** em projetos que conectam dispositivos.
 
-Sou desenvolvedor por diversão e **vibecoder por falta de horas no dia**. 😄 Sei programar. O que ainda não consegui foi fazer a semana ter oito dias. Com a IA, consigo tirar do papel projetos que, sozinho, ficariam na lista do “quando eu tiver tempo”.
+Sou desenvolvedor por diversão e **vibecoder por falta de horas no dia**. 😄 O que ainda não consegui foi fazer a semana ter oito dias. Com a IA, consigo tirar do papel projetos que, sozinho, ficariam na lista do “quando eu tiver tempo”.
 
 ## Projetos em destaque
 
@@ -70,6 +70,14 @@ Um estudo inspirado no Instagram. O código mostra como publicar uma imagem, atu
 
 [Ver todos os repositórios →](https://github.com/airodrigues?tab=repositories)
 
+## O que acontece enquanto eu deveria estar dormindo 🌙
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=airodrigues&amp;theme=tokyonight" alt="Estatísticas de atividade no GitHub">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=airodrigues&amp;theme=tokyonight" alt="Linguagens mais usadas por número de repositórios">
+  <img width="100%" src="./contribuicoes.svg" alt="Contribuições por semana nos últimos 365 dias">
+</p>
+
 ## E pra pagar as contas? 💼
 
 O Rachaí divide a conta, o Zerup calcula quem deve pra quem e **o SAP paga os boletos**. 😄
@@ -80,4 +88,4 @@ Sou **consultor SAP SD sênior** com mais de 25 anos de experiência no ecossist
 - **Projetos internacionais** — Participei de rollouts globais com atuação na Suíça, Alemanha, Canadá e México.
 - **ABAP** — Uso depuração e análise técnica para investigar falhas e escrever especificações mais precisas.
 
-Atualmente curso a **pós-graduação em Supply Chain Management na FGV**. Sim, achei mais uma coisa pra fazer nas mesmas 24 horas. 😅
+Concluí a **pós-graduação em Supply Chain Management na FGV**. Sim, achei mais uma coisa pra fazer nas mesmas 24 horas. 😅

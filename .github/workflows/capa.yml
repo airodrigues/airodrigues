@@ -1,7 +1,7 @@
-name: Capa diária
+name: Capa diÃ¡ria
 on:
   schedule:
-    - cron: '17 3 * * *' # 00h17 em Brasília (UTC-3)
+    - cron: '17 3 * * *' # 00h17 em BrasÃ­lia (UTC-3)
   workflow_dispatch:
 
 permissions:
@@ -16,14 +16,17 @@ jobs:
       - uses: actions/checkout@v4
       - name: Selecionar a capa do dia
         run: python3 .github/capa.py
-      - name: Publicar se a capa mudou
+      - name: Atualizar o gráfico de contribuições
+        continue-on-error: true
+        run: python3 .github/atividade.py
+      - name: Publicar alterações do perfil
         run: |
-          if git diff --quiet -- README.md; then
-            echo "A capa de hoje já está publicada."
+          if git diff --quiet -- README.md contribuicoes.svg; then
+            echo "A capa de hoje jÃ¡ estÃ¡ publicada."
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md
-          git commit -m "Atualiza a capa do perfil"
+          git add README.md contribuicoes.svg
+          git commit -m "Atualiza a capa e as contribuições do perfil"
           git push
