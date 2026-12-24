@@ -1,7 +1,7 @@
-name: Capa diÃ¡ria
+name: Capa diária
 on:
   schedule:
-    - cron: '17 3 * * *' # 00h17 em BrasÃ­lia (UTC-3)
+    - cron: '17 3 * * *' # 00h17 em Brasília (UTC-3)
   workflow_dispatch:
 
 permissions:
@@ -19,14 +19,19 @@ jobs:
       - name: Atualizar o gráfico de contribuições
         continue-on-error: true
         run: python3 .github/atividade.py
+      - name: Atualizar o volume por linguagem
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/linguagens.py
       - name: Publicar alterações do perfil
         run: |
-          if git diff --quiet -- README.md contribuicoes.svg; then
-            echo "A capa de hoje jÃ¡ estÃ¡ publicada."
+          if git diff --quiet -- README.md contribuicoes.svg linguagens.svg; then
+            echo "Perfil atualizado."
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md contribuicoes.svg
-          git commit -m "Atualiza a capa e as contribuições do perfil"
+          git add README.md contribuicoes.svg linguagens.svg
+          git commit -m "Atualiza a capa e os gráficos do perfil"
           git push

@@ -76,7 +76,7 @@ Um estudo inspirado no Instagram. O código mostra como publicar uma imagem, atu
 
 <p align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=airodrigues&amp;theme=tokyonight" alt="Estatísticas de atividade no GitHub">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=airodrigues&amp;theme=tokyonight" alt="Linguagens mais usadas por número de repositórios">
+  <img width="49%" src="./linguagens.svg" alt="Volume em bytes por linguagem nos repositórios públicos próprios, sem forks">
   <img width="100%" src="./contribuicoes.svg" alt="Contribuições por semana nos últimos 365 dias">
 </p>
 
