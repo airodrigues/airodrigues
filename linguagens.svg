@@ -4,26 +4,26 @@
 <text x="20" y="37" font-size="20" fill="#70a5fd">Linguagens por volume</text>
 <circle cx="25" cy="60" r="5" fill="#70a5fd"/>
 <text x="38" y="65" fill="#d3dcfc" font-size="14">TypeScript</text>
-<text x="175" y="65" text-anchor="end" font-size="14" fill="#58d1bf">59,41%</text>
-<circle cx="254" cy="117" r="50" fill="none" stroke="#70a5fd" stroke-width="21" pathLength="100" stroke-dasharray="59.405554 100" stroke-dashoffset="0.000000" transform="rotate(-90 254 117)"/>
+<text x="175" y="65" text-anchor="end" font-size="14" fill="#58d1bf">59,60%</text>
+<circle cx="254" cy="117" r="50" fill="none" stroke="#70a5fd" stroke-width="21" pathLength="100" stroke-dasharray="59.597305 100" stroke-dashoffset="0.000000" transform="rotate(-90 254 117)"/>
 <circle cx="25" cy="83" r="5" fill="#ff9c73"/>
 <text x="38" y="88" fill="#d3dcfc" font-size="14">HTML</text>
-<text x="175" y="88" text-anchor="end" font-size="14" fill="#58d1bf">20,83%</text>
-<circle cx="254" cy="117" r="50" fill="none" stroke="#ff9c73" stroke-width="21" pathLength="100" stroke-dasharray="20.834078 100" stroke-dashoffset="-59.405554" transform="rotate(-90 254 117)"/>
+<text x="175" y="88" text-anchor="end" font-size="14" fill="#58d1bf">20,72%</text>
+<circle cx="254" cy="117" r="50" fill="none" stroke="#ff9c73" stroke-width="21" pathLength="100" stroke-dasharray="20.717616 100" stroke-dashoffset="-59.597305" transform="rotate(-90 254 117)"/>
 <circle cx="25" cy="106" r="5" fill="#bb97fa"/>
 <text x="38" y="111" fill="#d3dcfc" font-size="14">Java</text>
-<text x="175" y="111" text-anchor="end" font-size="14" fill="#58d1bf">5,77%</text>
-<circle cx="254" cy="117" r="50" fill="none" stroke="#bb97fa" stroke-width="21" pathLength="100" stroke-dasharray="5.769649 100" stroke-dashoffset="-80.239632" transform="rotate(-90 254 117)"/>
+<text x="175" y="111" text-anchor="end" font-size="14" fill="#58d1bf">5,74%</text>
+<circle cx="254" cy="117" r="50" fill="none" stroke="#bb97fa" stroke-width="21" pathLength="100" stroke-dasharray="5.738285 100" stroke-dashoffset="-80.314921" transform="rotate(-90 254 117)"/>
 <circle cx="25" cy="129" r="5" fill="#4bdec2"/>
 <text x="38" y="134" fill="#d3dcfc" font-size="14">Rust</text>
-<text x="175" y="134" text-anchor="end" font-size="14" fill="#58d1bf">4,12%</text>
-<circle cx="254" cy="117" r="50" fill="none" stroke="#4bdec2" stroke-width="21" pathLength="100" stroke-dasharray="4.122894 100" stroke-dashoffset="-86.009281" transform="rotate(-90 254 117)"/>
+<text x="175" y="134" text-anchor="end" font-size="14" fill="#58d1bf">4,10%</text>
+<circle cx="254" cy="117" r="50" fill="none" stroke="#4bdec2" stroke-width="21" pathLength="100" stroke-dasharray="4.100481 100" stroke-dashoffset="-86.053206" transform="rotate(-90 254 117)"/>
 <circle cx="25" cy="152" r="5" fill="#f4c36b"/>
 <text x="38" y="157" fill="#d3dcfc" font-size="14">CSS</text>
-<text x="175" y="157" text-anchor="end" font-size="14" fill="#58d1bf">2,50%</text>
-<circle cx="254" cy="117" r="50" fill="none" stroke="#f4c36b" stroke-width="21" pathLength="100" stroke-dasharray="2.499077 100" stroke-dashoffset="-90.132174" transform="rotate(-90 254 117)"/>
+<text x="175" y="157" text-anchor="end" font-size="14" fill="#58d1bf">2,49%</text>
+<circle cx="254" cy="117" r="50" fill="none" stroke="#f4c36b" stroke-width="21" pathLength="100" stroke-dasharray="2.493643 100" stroke-dashoffset="-90.153687" transform="rotate(-90 254 117)"/>
 <circle cx="25" cy="175" r="5" fill="#8894b7"/>
 <text x="38" y="180" fill="#d3dcfc" font-size="14">Outras</text>
-<text x="175" y="180" text-anchor="end" font-size="14" fill="#58d1bf">7,37%</text>
-<circle cx="254" cy="117" r="50" fill="none" stroke="#8894b7" stroke-width="21" pathLength="100" stroke-dasharray="7.368749 100" stroke-dashoffset="-92.631251" transform="rotate(-90 254 117)"/>
+<text x="175" y="180" text-anchor="end" font-size="14" fill="#58d1bf">7,35%</text>
+<circle cx="254" cy="117" r="50" fill="none" stroke="#8894b7" stroke-width="21" pathLength="100" stroke-dasharray="7.352670 100" stroke-dashoffset="-92.647330" transform="rotate(-90 254 117)"/>
 <text x="254" y="122" text-anchor="middle" fill="#a9b1d6" font-size="14">bytes</text></svg>

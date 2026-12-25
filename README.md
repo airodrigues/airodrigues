@@ -1,4 +1,4 @@
-![Observatório ao entardecer em pixel art](./capas/C1.jpg)
+![Tucano na paisagem tropical](./capas/C2.jpg)
 
 # Alexandre Iglesias Rodrigues
 
