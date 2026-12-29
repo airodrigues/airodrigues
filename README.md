@@ -1,4 +1,4 @@
-![Máquina de café em desenho técnico](./capas/C5.jpg)
+![Observatório ao entardecer em pixel art](./capas/C1.jpg)
 
 # Alexandre Iglesias Rodrigues
 
