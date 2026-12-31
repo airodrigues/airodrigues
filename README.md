@@ -1,4 +1,4 @@
-![Tucano na paisagem tropical](./capas/C2.jpg)
+![Carro vermelho na salina](./capas/C3.jpg)
 
 # Alexandre Iglesias Rodrigues
 
