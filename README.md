@@ -1,4 +1,4 @@
-![Carro vermelho na salina](./capas/C3.jpg)
+![Carpas entre peônias](./capas/C4.jpg)
 
 # Alexandre Iglesias Rodrigues
 
