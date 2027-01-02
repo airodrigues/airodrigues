@@ -1,4 +1,4 @@
-![Carpas entre peônias](./capas/C4.jpg)
+![Máquina de café em desenho técnico](./capas/C5.jpg)
 
 # Alexandre Iglesias Rodrigues
 
